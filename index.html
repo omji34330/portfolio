@@ -66,6 +66,9 @@ section{padding:clamp(44px,7vw,85px) 0;border-top:1px solid var(--line)}
 .contact-details{font-style:normal;display:grid;gap:8px;max-width:580px;margin:22px auto 0;color:var(--muted);overflow-wrap:anywhere}
 .contact-details strong{color:var(--text);margin-right:8px}
 .contact-details a{color:var(--cyan);text-decoration:underline;text-underline-offset:3px}
+.contact-row{display:grid;grid-template-columns:24px 75px minmax(0,1fr);align-items:center;gap:10px;text-align:left}
+.contact-icon{width:21px;height:21px;color:var(--red)}
+@media(max-width:480px){.contact-row{grid-template-columns:20px minmax(0,1fr);gap:4px 8px}.contact-row a{grid-column:2}.contact-icon{width:18px;height:18px}}
 footer{padding:22px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.85rem}
 .foot{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap}
 @media(max-width:760px){
@@ -144,11 +147,11 @@ footer{padding:22px 0;border-top:1px solid var(--line);color:var(--muted);font-s
 </div></div></section>
 <section id="contact"><div class="shell"><div class="contact"><div class="mono" style="color:var(--cyan)">Get in touch</div><h2>Contact Us</h2><p>Let’s build something together.</p>
 <address class="contact-details">
-<div><strong>Email</strong> <a href="mailto:omjig25@gmail.com">omjig25@gmail.com</a></div>
-<div><strong>Phone</strong> <a href="tel:+919532590694">9532590694</a></div>
-<div><strong>Location</strong> Kanpur, Uttar Pradesh</div>
-<div><strong>GitHub</strong> <a href="https://github.com/omji34330" target="_blank" rel="noopener noreferrer">github.com/omji34330</a></div>
-<div><strong>LinkedIn</strong> <a href="https://www.linkedin.com/in/om-ji-gupta-66395a289" target="_blank" rel="noopener noreferrer">linkedin.com/in/om-ji-gupta-66395a289</a></div>
+<div class="contact-row"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg><strong>Email</strong><a href="mailto:omjig25@gmail.com">omjig25@gmail.com</a></div>
+<div class="contact-row"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3 4 5c-2 4 8 16 13 15l3-3-5-4-2 2c-3-1-5-4-6-6l2-2z"/></svg><strong>Phone</strong><a href="tel:+919532590694">9532590694</a></div>
+<div class="contact-row"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0z"/><circle cx="12" cy="10" r="2.5"/></svg><strong>Location</strong><a href="https://www.google.com/maps/search/?api=1&query=Kanpur%2C%20Uttar%20Pradesh" target="_blank" rel="noopener noreferrer">Kanpur, Uttar Pradesh</a></div>
+<div class="contact-row"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M8 19v-3c-3-1-5-3-5-7 0-2 1-3 2-4l1-3 4 2h4l4-2 1 3c1 1 2 2 2 4 0 4-2 6-5 7v3"/><path d="M8 17c-3 1-4-1-5-2"/></svg><strong>GitHub</strong><a href="https://github.com/omji34330" target="_blank" rel="noopener noreferrer">github.com/omji34330</a></div>
+<div class="contact-row"><svg class="contact-icon" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7m0-10v.5M12 17v-7m0 3c0-4 5-4 5 0v4"/></svg><strong>LinkedIn</strong><a href="https://www.linkedin.com/in/om-ji-gupta-66395a289" target="_blank" rel="noopener noreferrer">linkedin.com/in/om-ji-gupta-66395a289</a></div>
 </address></div></div></section>
 </main>
 <footer><div class="shell foot"><span>© Om Ji Gupta</span><a href="#top">Back to top ↑</a></div></footer>

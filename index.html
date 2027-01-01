@@ -168,6 +168,17 @@ a:hover { color: var(--accent); }
 .project-details { margin: 0; padding-left: 1.25rem; }
 .project-details li + li { margin-top: 8px; }
 
+/* Education and certificates tables */
+.table-wrap { overflow-x: auto; }
+.details-table { width: 100%; border-collapse: collapse; text-align: left; }
+.details-table th, .details-table td { padding: 14px 12px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+.details-table thead th { color: var(--muted); font-size: .9rem; font-weight: 600; border-top: 1px solid var(--rule); }
+.details-table tbody th { font-weight: 500; width: 43%; }
+.details-table td { color: var(--muted); }
+@media (max-width: 600px) {
+  .details-table th, .details-table td { padding: 10px 6px; overflow-wrap: anywhere; }
+}
+
 /* Skills */
 .skills { margin: 0; }
 .skills div {
@@ -305,36 +316,31 @@ a:hover { color: var(--accent); }
   <section class="section" id="education">
     <div class="wrap split">
       <h2>Education</h2>
-      <ol class="education-list detail-list">
-        <li>
-          <h3 class="entry">B.Tech, Computer Science and Engineering</h3>
-          <p class="entry-details">Allenhouse Institute of Technology · Currently pursuing</p>
-        </li>
-        <li>
-          <h3 class="entry">Class 12</h3>
-          <p class="entry-details">National Institute of Open Schooling (NIOS) · 2026</p>
-        </li>
-        <li>
-          <h3 class="entry">Class 10</h3>
-          <p class="entry-details">The Model Senior Secondary · CBSE · 2023</p>
-        </li>
-      </ol>
+      <div class="table-wrap">
+        <table class="details-table" aria-label="Education">
+          <thead><tr><th scope="col">Qualification</th><th scope="col">Details</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">B.Tech, Computer Science and Engineering</th><td>Allenhouse Institute of Technology · Currently pursuing</td></tr>
+            <tr><th scope="row">Class 12</th><td>National Institute of Open Schooling (NIOS) · 2026</td></tr>
+            <tr><th scope="row">Class 10</th><td>The Model Senior Secondary · CBSE · 2023</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 
   <section class="section" id="workshops">
     <div class="wrap split">
       <h2>Workshops &amp; Certificates</h2>
-      <ol class="education-list detail-list">
-        <li>
-          <h3 class="entry">Course on Computer Concepts (CCC)</h3>
-          <p class="entry-details">NIELIT · Passed with Grade C · 90 hours · Issued 27 July 2026</p>
-        </li>
-        <li>
-          <h3 class="entry">International Workshop on Cryptology and Network Security in the Era of Machine Learning and Data Science (IWCNS-26)</h3>
-          <p class="entry-details">Certificate of Participation · 21–26 September 2026 · Allenhouse Institute of Technology, Rooma, Kanpur</p>
-        </li>
-      </ol>
+      <div class="table-wrap">
+        <table class="details-table" aria-label="Workshops &amp; Certificates">
+          <thead><tr><th scope="col">Certificate or workshop</th><th scope="col">Details</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Course on Computer Concepts (CCC)</th><td>NIELIT · Passed with Grade C · 90 hours · Issued 27 July 2026</td></tr>
+            <tr><th scope="row">International Workshop on Cryptology and Network Security in the Era of Machine Learning and Data Science (IWCNS-26)</th><td>Certificate of Participation · 21–26 September 2026 · Allenhouse Institute of Technology, Rooma, Kanpur</td></tr>
+          </tbody>
+        </table>
+      </div>
     </div>
   </section>
 

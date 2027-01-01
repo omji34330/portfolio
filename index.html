@@ -95,9 +95,15 @@ a:hover { color: var(--accent); }
 .portrait {
   margin: 0;
   aspect-ratio: 3 / 4;
-  background: var(--plate);
+  background: transparent;
   overflow: hidden;
   isolation: isolate;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent),
+    linear-gradient(to bottom, transparent, #000 4%, #000 82%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 7%, #000 93%, transparent),
+    linear-gradient(to bottom, transparent, #000 4%, #000 82%, transparent);
+  -webkit-mask-composite: source-in;
+  mask-composite: intersect;
 }
 .portrait img {
   display: block;
@@ -107,6 +113,11 @@ a:hover { color: var(--accent); }
   object-position: center top;
   mix-blend-mode: multiply;
 }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) .portrait img { mix-blend-mode: normal; }
+}
+:root[data-theme="dark"] .portrait img { mix-blend-mode: normal; }
 
 /* Sections */
 .section { border-top: 1px solid var(--rule); padding-block: clamp(56px, 8vw, 104px); }

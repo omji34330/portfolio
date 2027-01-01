@@ -165,6 +165,9 @@ a:hover { color: var(--accent); }
 .demo { font-weight: 500; color: var(--accent); }
 .demo:hover { color: var(--ink); }
 
+.project-details { margin: 0; padding-left: 1.25rem; }
+.project-details li + li { margin-top: 8px; }
+
 /* Skills */
 .skills { margin: 0; }
 .skills div {
@@ -188,6 +191,10 @@ a:hover { color: var(--accent); }
 }
 .entry + p { margin: 0; color: var(--muted); }
 .education-list { display: grid; gap: 28px; }
+.detail-list { margin: 0; padding-left: 1.25rem; }
+.detail-list > li::marker { color: var(--accent); }
+.detail-list ul { margin: 0; padding-left: 1.25rem; color: var(--muted); }
+.detail-list .entry { margin-bottom: 8px; }
 
 .big {
   font-family: var(--serif);
@@ -268,10 +275,7 @@ a:hover { color: var(--accent); }
             <h3>Eco Grid</h3>
             <a class="demo" href="https://frontend-five-beryl-32.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
           </div>
-          <div>
-            <p>Developed an AI model to forecast electricity generation and consumption.</p>
-            <p>Used the model to estimate energy supply and demand.</p>
-          </div>
+          <ul class="project-details"><li>Developed an AI model to forecast electricity generation and consumption.</li><li>Used the model to estimate energy supply and demand.</li></ul>
         </article>
 
         <article class="project">
@@ -279,10 +283,7 @@ a:hover { color: var(--accent); }
             <h3>Agri Vision AI</h3>
             <a class="demo" href="https://agri-vision-ai-delta.vercel.app/" target="_blank" rel="noopener noreferrer">Live demo</a>
           </div>
-          <div>
-            <p>Developed an AI-powered plant doctor to help identify plant health problems.</p>
-            <p>Designed the project to support plant care and disease identification.</p>
-          </div>
+          <ul class="project-details"><li>Developed an AI-powered plant doctor to help identify plant health problems.</li><li>Designed the project to support plant care and disease identification.</li></ul>
         </article>
       </div>
     </div>
@@ -303,38 +304,36 @@ a:hover { color: var(--accent); }
   <section class="section" id="education">
     <div class="wrap split">
       <h2>Education</h2>
-      <div class="education-list">
-        <div>
+      <ul class="education-list detail-list">
+        <li>
           <h3 class="entry">B.Tech, Computer Science and Engineering</h3>
-          <p>Allenhouse Institute of Technology. Currently pursuing.</p>
-        </div>
-        <div>
+          <ul><li>Allenhouse Institute of Technology</li><li>Currently pursuing</li></ul>
+        </li>
+        <li>
           <h3 class="entry">Class 12</h3>
-          <p>National Institute of Open Schooling (NIOS) · 2026</p>
-        </div>
-        <div>
+          <ul><li>National Institute of Open Schooling (NIOS)</li><li>2026</li></ul>
+        </li>
+        <li>
           <h3 class="entry">Class 10</h3>
-          <p>The Model Senior Secondary · CBSE · 2023</p>
-        </div>
-      </div>
+          <ul><li>The Model Senior Secondary</li><li>CBSE</li><li>2023</li></ul>
+        </li>
+      </ul>
     </div>
   </section>
 
   <section class="section" id="workshops">
     <div class="wrap split">
       <h2>Workshops &amp; Certificates</h2>
-      <div class="education-list">
-        <div>
+      <ul class="education-list detail-list">
+        <li>
           <h3 class="entry">Course on Computer Concepts (CCC)</h3>
-          <p>NIELIT · Passed with Grade C · 27 July 2026</p>
-          <p>90 hours</p>
-        </div>
-        <div>
+          <ul><li>NIELIT</li><li>Passed with Grade C</li><li>90 hours</li><li>Issued 27 July 2026</li></ul>
+        </li>
+        <li>
           <h3 class="entry">International Workshop on Cryptology and Network Security in the Era of Machine Learning and Data Science (IWCNS-26)</h3>
-          <p>Certificate of Participation · 21–26 September 2026</p>
-          <p>Allenhouse Institute of Technology, Rooma, Kanpur</p>
-        </div>
-      </div>
+          <ul><li>Certificate of Participation</li><li>21–26 September 2026</li><li>Allenhouse Institute of Technology, Rooma, Kanpur</li></ul>
+        </li>
+      </ul>
     </div>
   </section>
 
